@@ -25,7 +25,7 @@ lais = {
     ],
     "learning": ["sql & modeling", "power bi", "git best practices"],
     "collaboration": "open to data projects and learning opportunities",
-    "ask_me_about": ["pandas keyerrors", "dml/ddl commands", "career transition"],
+    "ask_me_about": ["pandas keyerrors", "career transition"],
     "fun_fact": "balancing study, career and even creating small games"
 }
 ```
